@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alejandro Millán López · Ingeniería de datos</title>
+<meta name="description" content="Alejandro Millán López, estudiante de Ingeniería y Sistemas de Datos en la ETSIT-UPM y atleta de velocidad. Currículum, videocurrículum y contacto.">
+<meta property="og:title" content="Alejandro Millán López · Ingeniería de datos">
+<meta property="og:description" content="Convierto datos en decisiones.">
+<meta property="og:image" content="assets/foto.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23c4502f'/%3E%3Ctext x='32' y='44' font-family='Arial Narrow,Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EAM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+/* =========================================================
+   CONFIGURACIÓN · solo hay que tocar estas líneas
+   ========================================================= */
+const CONFIG = {
+  video: "assets/videocv.mp4",
+  linkedin: "https://www.linkedin.com/in/alejandromillanlopez",
+  email: "alejmillanlopez@gmail.com",
+  github: "https://github.com/alejandromillanlopez"  
+};
+</script>
+<style>
+:root{
+  --bg:#f7f7f4; --white:#fff; --ink:#14212e; --muted:#5b6876;
+  --navy:#14304a; --sky:#86bce6; --sky2:#dcebf7; --track:#c4502f; --track2:#ad4428; --line:#dcdfe2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+h1,h2,h3,.cond{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+a{color:var(--navy)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+section{padding:90px 0}
+.sec-head{display:flex;align-items:flex-end;gap:16px;margin-bottom:34px}
+.lane-no{width:48px;height:48px;flex:none;background:var(--track);color:#fff;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.8rem;display:grid;place-items:center;border-radius:4px}
+.sec-head small{display:block;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--track)}
+.sec-head h2{font-size:2.9rem;line-height:.95;color:var(--navy)}
+
+/* tira de pista */
+.strip{height:14px;background:var(--track);border-bottom:3px solid #fff;box-shadow:0 3px 0 var(--track)}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.5rem;text-transform:uppercase;color:var(--navy);text-decoration:none}
+.brand span{color:var(--track)}
+nav a{margin-left:26px;font-size:.9rem;color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--track)}
+
+/* portada */
+.hero{background:var(--white);padding:60px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:60px;align-items:center}
+
+.kick{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(2.8rem,7vw,5.4rem);font-weight:800;line-height:.88;color:var(--navy);margin:14px 0 20px}
+.hero h1 span{color:var(--track)}
+.claim{font-size:1.45rem;font-weight:600}
+.claim b{background:linear-gradient(transparent 60%,var(--sky2) 60%)}
+.sub{color:var(--muted);margin:12px 0 30px;max-width:30rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 22px;border:2px solid var(--navy);border-radius:4px;font-weight:600;font-size:.95rem;color:var(--navy);text-decoration:none;transition:.15s}
+.btn:hover{background:var(--navy);color:#fff}
+.btn.fill{background:var(--track);border-color:var(--track);color:#fff}
+.btn.fill:hover{background:var(--track2);border-color:var(--track2)}
+.portrait{position:relative;margin-right:18px}
+.portrait img{width:100%;display:block;border-radius:4px}
+/* dorsal */
+.bib{position:absolute;left:-30px;bottom:-26px;width:190px;background:#fff;border:1px solid #cfd4d8;border-radius:6px;padding:12px 14px 10px;text-align:center;box-shadow:0 12px 26px rgba(0,0,0,.18);transform:rotate(-4deg)}
+.bib::before,.bib::after{content:"";position:absolute;top:8px;width:7px;height:7px;border-radius:50%;background:#b9c0c6}
+.bib::before{left:9px}.bib::after{right:9px}
+.bib .top{font-size:.62rem;font-weight:600;letter-spacing:.12em;color:var(--muted)}
+.bib .num{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:3.6rem;line-height:.95;color:var(--navy)}
+.bib .nm{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1rem;letter-spacing:.06em;color:var(--track)}
+
+/* la pista con las cifras */
+.track{background:var(--track);padding:26px 0;position:relative;overflow:hidden}
+.track::after{content:"";position:absolute;top:0;bottom:0;right:6%;width:28px;opacity:.9;
+  background:conic-gradient(#fff 25%,#14212e 0 50%,#fff 0 75%,#14212e 0) 0 0/14px 14px}
+.lanes{position:relative}
+.lane{display:grid;grid-template-columns:44px 140px 1fr;align-items:center;gap:18px;border-top:2px solid rgba(255,255,255,.85);padding:12px 0}
+.lane:last-child{border-bottom:2px solid rgba(255,255,255,.85)}
+.lane .n{background:#fff;color:var(--track);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.5rem;text-align:center;border-radius:3px;line-height:1.4}
+.lane .v{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:2.4rem;color:#fff;line-height:1}
+.lane .t{color:#fde7df;font-weight:500}
+
+/* sobre mí */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px}
+.about p{margin-bottom:1rem}
+.side{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px}
+.side h3{font-size:1.4rem;color:var(--navy);margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tags:last-child{margin-bottom:0}
+.tag{background:var(--sky2);color:var(--navy);border-radius:4px;padding:5px 11px;font-size:.87rem;font-weight:500}
+
+/* palmarés */
+table{width:100%;border-collapse:collapse;background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:56px}
+th{background:var(--navy);color:#fff;text-align:left;font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:1rem;padding:12px 18px}
+td{padding:14px 18px;border-top:1px solid var(--line)}
+td.pos{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.7rem;color:var(--track);width:80px}
+.caption{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.4rem;color:var(--navy);margin:56px 0 -42px}
+
+/* medir analizar mejorar */
+.cycle{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--white)}
+.phase{padding:28px;border-left:1px solid var(--line)}
+.phase:first-child{border-left:0}
+.clock{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1rem;color:#fff;background:var(--navy);display:inline-block;padding:2px 10px;border-radius:3px;letter-spacing:.05em}
+.phase h3{font-size:2rem;color:var(--navy);margin:12px 0 4px}
+.phase p{color:var(--muted);font-size:.96rem}
+.phase .data{margin-top:12px;font-size:.88rem;font-weight:600;color:var(--track)}
+.cycle-note{margin-top:14px;color:var(--muted)}
+
+/* vídeo, cv */
+.video{aspect-ratio:16/9;background:var(--navy);border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.video iframe,.video video{width:100%;height:100%;border:0;display:block;background:#000}
+.video .ph{color:#cfe0ee;text-align:center}
+.video .ph .btn{color:#fff;border-color:#fff;margin-top:14px}
+.cvbox{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.cvbox p{color:var(--muted);margin-bottom:24px}
+.cvframe{border:1px solid var(--line);border-radius:6px;overflow:hidden;height:760px;background:#fff}
+.cvframe iframe{width:100%;height:100%;border:0}
+
+/* meta: contacto */
+.finish{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.finish::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;
+  background:conic-gradient(#fff 25%,var(--navy) 0 50%,#fff 0 75%,var(--navy) 0) 0 0/28px 28px}
+.finish .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.finish h2{font-size:3.6rem;line-height:.9}
+.finish h2 span{color:var(--sky)}
+.finish p{color:#b9cadb;margin-top:14px}
+.links a{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.2);text-decoration:none;color:#fff;font-weight:500}
+.links a:first-child{border-top:1px solid rgba(255,255,255,.2)}
+.links a small{color:#9fb6cb;font-weight:400}
+.links a:hover{color:var(--sky)}
+footer{background:var(--navy);color:#7f97ad;text-align:center;font-size:.85rem;padding:0 0 36px}
+
+@media (max-width:880px){
+  nav{display:none}
+  .hero .wrap,.about,.cvbox,.finish .wrap{grid-template-columns:1fr}
+  .portrait{max-width:330px;margin:10px auto 30px}
+  .bib{left:-12px;width:160px}
+  .lane{grid-template-columns:36px 92px 1fr;gap:12px}
+  .lane .v{font-size:1.9rem}
+  .track::after{display:none}
+  .cycle{grid-template-columns:1fr}
+  .phase{border-left:0;border-top:1px solid var(--line)}
+  .cvframe{height:520px}
+  .finish h2{font-size:2.8rem}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="strip"></div>
+<header><div class="wrap">
+  <a class="brand" href="#inicio">Alejandro <span>Millán</span></a>
+  <nav><a href="#sobre-mi">Sobre mí</a><a href="#videocv">Vídeo</a><a href="#cv">Currículum</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<section class="hero" id="inicio"><div class="wrap">
+  <div>
+    <div class="kick">Ingeniería y Sistemas de Datos · ETSIT-UPM</div>
+    <h1>Alejandro<br><span>Millán López</span></h1>
+    <p class="claim">Convierto <b>datos en decisiones</b>.</p>
+    <p class="sub">Estudiante de ingeniería de datos y atleta de velocidad. Busco prácticas en Data &amp; Analytics.</p>
+    <div class="btns">
+      <a class="btn fill" href="assets/CV-AlejandroMillan.pdf" download>Descargar CV</a>
+      <a class="btn" href="#videocv">Ver videocurrículum</a>
+    </div>
+  </div>
+  <div class="portrait">
+    <img src="assets/foto.jpg" alt="Foto de Alejandro Millán López">
+    <div class="bib"><div class="top">ETSIT-UPM · DATA</div><div class="num">60</div><div class="nm">MILLÁN</div></div>
+  </div>
+</div></section>
+
+<div class="track"><div class="wrap lanes">
+  <div class="lane"><div class="n">1</div><div class="v">1.º</div><div class="t">Campeón de Madrid sub-18 · 60 m lisos</div></div>
+  <div class="lane"><div class="n">2</div><div class="v">7.º</div><div class="t">Campeonato de España sub-18 · 60 m lisos</div></div>
+  <div class="lane"><div class="n">3</div><div class="v">3.º</div><div class="t">curso del Grado en Ingeniería y Sistemas de Datos</div></div>
+  <div class="lane"><div class="n">4</div><div class="v">4</div><div class="t">veranos con trabajos de responsabilidad</div></div>
+</div></div>
+
+<section id="sobre-mi"><div class="wrap">
+  <div class="sec-head"><div class="lane-no">1</div><div><small>En la salida</small><h2>Sobre mí</h2></div></div>
+  <div class="about">
+    <div>
+      <p>Estudio tercero del Grado en Ingeniería y Sistemas de Datos en la ETSIT de la Universidad Politécnica de Madrid. Programo en Python, SQL, Java y C, y trabajo con Git para el control de versiones.</p>
+      <p>Soy atleta de velocidad: campeón de Madrid sub-18 en 60 metros lisos y séptimo de España. En una carrera de siete segundos, cada centésima cuenta, y eso me ha enseñado a trabajar con objetivos medibles.</p>
+      <p>He compaginado los estudios con trabajos de verano: socorrista en tres temporadas, profesor particular y personal de equipo en Rodilla. De ahí saco la calma bajo presión y la capacidad de adaptar lo que explico a cada persona.</p>
+    </div>
+    <div class="side">
+      <h3>Herramientas</h3>
+      <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">C</span><span class="tag">Git y GitHub</span><span class="tag">Excel avanzado</span></div>
+      <h3>Formación complementaria</h3>
+      <div class="tags"><span class="tag">Certificación en IA generativa con grandes modelos de lenguaje</span></div>
+      <h3>Idiomas</h3>
+      <div class="tags"><span class="tag">Español · nativo</span><span class="tag">Inglés · B2</span></div>
+    </div>
+  </div>
+
+  <p class="caption">Palmarés</p>
+  <table>
+    <tr><th>Pos.</th><th>Prueba</th><th>Competición</th><th>Categoría</th></tr>
+    <tr><td class="pos">1.º</td><td>60 m lisos</td><td>Campeonato de Madrid</td><td>Sub-18</td></tr>
+    <tr><td class="pos">7.º</td><td>60 m lisos</td><td>Campeonato de España</td><td>Sub-18</td></tr>
+  </table>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><div class="lane-no">2</div><div><small>Entrenamiento</small><h2>Cómo trabajo</h2></div></div>
+  <div class="cycle">
+    <div class="phase"><span class="clock">00:01</span><h3>Medir</h3><p>Sin datos fiables no hay mejora posible. En la pista, cada salida se cronometra.</p><div class="data">Tiempos, salidas, marcas</div></div>
+    <div class="phase"><span class="clock">00:02</span><h3>Analizar</h3><p>Revisar cada salida y cada entrenamiento para encontrar qué falla y por qué.</p><div class="data">Patrones y causas</div></div>
+    <div class="phase"><span class="clock">00:03</span><h3>Mejorar</h3><p>Pequeños cambios, comprobados con datos, que se notan en la siguiente carrera.</p><div class="data">Ajustar y repetir</div></div>
+  </div>
+  <p class="cycle-note">El mismo ciclo que aplico en la pista es el que sigue un ingeniero de datos.</p>
+</div></section>
+
+<section id="videocv" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><div class="lane-no">3</div><div><small>Videocurrículum</small><h2>Me presento en vídeo</h2></div></div>
+  <div class="video" id="video-box"></div>
+</div></section>
+
+<section id="cv" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><div class="lane-no">4</div><div><small>Ficha técnica</small><h2>Currículum</h2></div></div>
+  <div class="cvbox">
+    <div>
+      <p>Mi formación, experiencia e idiomas en una página. Puedes verlo aquí o descargarlo en PDF.</p>
+      <a class="btn fill" href="assets/CV-AlejandroMillan.pdf" download>Descargar CV en PDF</a>
+    </div>
+    <div class="cvframe"><iframe src="assets/CV-AlejandroMillan.pdf#view=FitH" title="Currículum de Alejandro Millán López"></iframe></div>
+  </div>
+</div></section>
+
+<section class="finish" id="contacto" style="padding-top:110px"><div class="wrap">
+  <div>
+    <h2>Línea de <span>meta</span></h2>
+    <p>Busco prácticas en Data &amp; Analytics. Si buscáis a alguien con base técnica y la disciplina de un atleta, escribidme.</p>
+  </div>
+  <div class="links" id="links"></div>
+</div></section>
+<footer>© <span id="year"></span> Alejandro Millán López · Convierto datos en decisiones</footer>
+
+<script>
+(function(){
+  const L = document.getElementById('links');
+  const add = (href, label, sub) => L.insertAdjacentHTML('beforeend',
+    `<a href="${href}" target="_blank" rel="noopener"><span>${label}</span><small>${sub} ↗</small></a>`);
+  if (CONFIG.email) add('mailto:'+CONFIG.email, 'Correo', CONFIG.email);
+  if (CONFIG.linkedin) add(CONFIG.linkedin, 'LinkedIn', CONFIG.linkedin.replace(/^https?:\/\/(www\.)?/,''));
+  if (CONFIG.github) add(CONFIG.github, 'GitHub', CONFIG.github.replace(/^https?:\/\/(www\.)?/,''));
+
+  const box = document.getElementById('video-box'), v = (CONFIG.video||'').trim();
+  const yt = v.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
+  if (yt) box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="Videocurrículum" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  else if (/\.(mp4|webm|mov)(\?|$)/i.test(v)) box.innerHTML = `<video src="${v}" controls preload="metadata" playsinline></video>`;
+  else if (v) box.innerHTML = `<div class="ph"><p>Mi videocurrículum está alojado fuera de esta web.</p><a class="btn" href="${v}" target="_blank" rel="noopener">Ver videocurrículum</a></div>`;
+  else box.innerHTML = `<div class="ph"><p>Videocurrículum próximamente.</p></div>`;
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
